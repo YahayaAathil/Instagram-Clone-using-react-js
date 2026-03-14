@@ -1,0 +1,184 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "chris_bumstead",
+        "profile_pic": "http://localhost:4000/assets/profile_pic1.jpg"
+      },
+      "image": "http://localhost:4000/assets/image1.png",
+      "caption": "Beautiful sunset #nature",
+      "likes": 50000,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "wow! Amazing shot!"
+        },
+        {
+          "user": "mark_92",
+          "comment": "where is this place?"
+        }
+      ],
+      "timestamp": "2026-02-11T14:30:00Z"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "ramon_dino",
+        "profile_pic": "http://localhost:4000/assets/profile_pic2.jpg"
+      },
+      "image": "http://localhost:4000/assets/image2.webp",
+      "caption": "Aesthetic #Hardworkpayoff",
+      "likes": 40000,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Hard Work Payoff!"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Beast Mode"
+        }
+      ],
+      "timestamp": "2026-03-11T15:30:00Z"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "justin_pf",
+        "profile_pic": "http://localhost:4000/assets/profile_pic3.jpg"
+      },
+      "image": "http://localhost:4000/assets/image3.jpg",
+      "caption": "Good Vibes #Classic",
+      "likes": "10000",
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Nice Pic!"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Looking Good"
+        }
+      ],
+      "timestamp": "2026-01-11T15:30:00Z"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "ryan_terry",
+        "profile_pic": "http://localhost:4000/assets/profile_pic4.jpg"
+      },
+      "image": "http://localhost:4000/assets/image4.jpg",
+      "caption": "Good Vibes #Classic",
+      "likes": 15000,
+      "comments": [
+        {
+          "user": "alice_wonder",
+          "comment": "Nice Pic!"
+        },
+        {
+          "user": "mark_92",
+          "comment": "Looking Good"
+        }
+      ],
+      "timestamp": "2026-01-11T15:30:00Z"
+    }
+  ],
+  "profile": {
+    "id": 101,
+    "username": "chris_bumstead",
+    "profile_pic": "http://localhost:4000/assets/profile_pic1.jpg"
+  },
+  "suggestions": [
+    {
+      "id": "101",
+      "username": "ramon_dino",
+      "profile_pic": "http://localhost:4000/assets/profile_pic2.jpg"
+    },
+    {
+      "id": "102",
+      "username": "justin_pf",
+      "profile_pic": "http://localhost:4000/assets/profile_pic3.jpg"
+    },
+    {
+      "id": "103",
+      "username": "ryan_terry",
+      "profile_pic": "http://localhost:4000/assets/profile_pic4.jpg"
+    },
+    {
+      "id": "104",
+      "username": "steve_prince",
+      "profile_pic": "http://localhost:4000/assets/profile_pic5.jpg"
+    }
+  ],
+  "story": [
+    {
+      "id": "1",
+      "user": {
+        "id": 101,
+        "username": "chris_bumstead",
+        "profile_pic": "http://localhost:4000/assets/profile_pic1.jpg"
+      },
+      "image": "http://localhost:4000/assets/storypic1.jpeg"
+    },
+    {
+      "id": "2",
+      "user": {
+        "id": 102,
+        "username": "ramon_dino",
+        "profile_pic": "http://localhost:4000/assets/profile_pic2.jpg"
+      },
+      "image": "http://localhost:4000/assets/storypic2.jpeg"
+    },
+    {
+      "id": "3",
+      "user": {
+        "id": 103,
+        "username": "justin_pf",
+        "profile_pic": "http://localhost:4000/assets/profile_pic3.jpg"
+      },
+      "image": "http://localhost:4000/assets/storypic3.jpeg"
+    },
+    {
+      "id": "4",
+      "user": {
+        "id": 104,
+        "username": "ryan_terry",
+        "profile_pic": "http://localhost:4000/assets/profile_pic4.jpg"
+      },
+      "image": "http://localhost:4000/assets/storypic4.jpeg"
+    },
+    {
+      "id": "5",
+      "user": {
+        "id": 105,
+        "username": "steve_prince",
+        "profile_pic": "http://localhost:4000/assets/profile_pic5.jpg"
+      },
+      "image": "http://localhost:4000/assets/storypic5.jpeg"
+    }
+  ],
+  "followers": [
+    {
+      "id": "102",
+      "username": "ramon_dino"
+    },
+    {
+      "id": "103",
+      "username": "justin_pf"
+    },
+    {
+      "id": "104",
+      "username": "ryan_terry"
+    },
+    {
+      "id": "104",
+      "username": "steve_prince"
+    }
+  ]
+}
